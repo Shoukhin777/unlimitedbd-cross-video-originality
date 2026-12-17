@@ -1,0 +1,9 @@
+# UnlimitedBD Cross Video Originality
+
+> Extract difference hashes from sampled frames and locate candidate visual reuse against a reference clip, including mirrored images.
+
+- [README](README.md): usage and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): audit function.
+
+2 fps 64-bit difference hashes; coarse matching may produce false positives or miss short reuse, crops and major transformations. Not copyright adjudication or semantic originality certification.
